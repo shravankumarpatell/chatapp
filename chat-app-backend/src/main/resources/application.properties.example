@@ -1,0 +1,13 @@
+spring.application.name=chat-app-backend
+
+spring.data.mongodb.uri=mongodb://localhost:27017/chatapp
+
+# Server port
+server.port=8080
+
+# Google OAuth2 Configuration
+# Replace with your actual Google Cloud credentials
+spring.security.oauth2.client.registration.google.client-id=YOUR_GOOGLE_CLIENT_ID
+spring.security.oauth2.client.registration.google.client-secret=YOUR_GOOGLE_CLIENT_SECRET
+spring.security.oauth2.client.registration.google.scope=email,profile
+spring.security.oauth2.client.registration.google.redirect-uri=http://localhost:8080/login/oauth2/code/google
